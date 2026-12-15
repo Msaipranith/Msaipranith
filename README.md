@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Senior Engineer and Java Backend Developer** with 3+ years of professional experience in designing, developing, and maintaining scalable enterprise applications.
+I'm a **Senior Engineer and Java Backend Developer** with 5+ years of professional experience in designing, developing, and maintaining scalable enterprise applications.
 
 I specialize in building robust backend systems using **Java, Spring Boot, REST APIs, and Microservices Architecture**, with a strong focus on performance, security, clean code, and maintainability.
 
@@ -79,11 +79,14 @@ I specialize in building robust backend systems using **Java, Spring Boot, REST 
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![JaCoCo](https://img.shields.io/badge/JaCoCo-CB0000?style=for-the-badge)
 
+
 ### Frontend
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
 
 ---
 
@@ -148,13 +151,16 @@ Explore my projects, technical expertise, professional experience, and engineeri
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Msaipranith&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true)](https://github.com/Msaipranith)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Msaipranith&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity" />
 
 </div>
+
+
 
 ---
 
