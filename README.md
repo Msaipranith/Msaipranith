@@ -152,14 +152,19 @@ Explore my projects, technical expertise, professional experience, and engineeri
 ---
 
 
-## 📈 Contribution Activity
+
+## 📈 Open Source Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Msaipranith&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity" />
+Passionate about continuous learning, building software,
+and contributing to the developer community.
+
+[![GitHub Contributions](https://img.shields.io/badge/View_GitHub_Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Msaipranith#year-list-container)
 
 </div>
 
+---
 
 
 ---
